@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+pandas
+sqlalchemy
+psycopg2-binary
+requests
+xlsxwriter
